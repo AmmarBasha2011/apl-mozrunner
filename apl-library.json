@@ -1,20 +1,20 @@
 {
-  "name": "mozrunner",
-  "package": "mozrunner",
-  "version": "1.0.0",
-  "title": "مكتبة mozrunner — مكتبة mozrunner للغة APL للغة APL",
-  "description": "مكتبة mozrunner للغة APL. كلمات عربية للغة APL تلف حزمة mozrunner.",
-  "entry": "mozrunner_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mozrunner"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mozrunner"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mozrunner"
+ "name": "mozrunner",
+ "package": "mozrunner",
+ "version": "1.0.0",
+ "title": "مكتبة mozrunner للغة APL",
+ "description": "مكتبة mozrunner للغة APL. كلمات عربية للغة APL تلف حزمة mozrunner.",
+ "entry": "mozrunner_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mozrunner"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mozrunner"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mozrunner"
 }
