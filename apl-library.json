@@ -3,7 +3,7 @@
  "package": "mozrunner",
  "version": "1.0.0",
  "title": "مكتبة mozrunner للغة APL",
- "description": "مكتبة mozrunner للغة APL. كلمات عربية للغة APL تلف حزمة mozrunner.",
+ "description": "تشغيل تطبيقات موزيلا وإدارتها بأسماء عربية: منصّات Gecko وBlink وفحص الانهيارات.",
  "entry": "mozrunner_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
